@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/keyships-header.svg" width="100%" alt="Keyships Analytics — Independent engineering and research lab">
+
 # Isai Lemuel Morales López
 
 **AI Architect · Senior AI Technical Lead · Software Engineer**
