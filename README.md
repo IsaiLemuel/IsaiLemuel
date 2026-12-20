@@ -1,140 +1,100 @@
-<h1 align="center">
-Hi, I'm Isai Lemuel Morales Lopez 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-</h1>
+<div align="center">
 
-<h3 align="center">
-🚀 AI Architect | Telecom | Multi-Agent Systems | AURA Project
-</h3>
+# Isai Lemuel Morales López
 
-<p align="center">
-  <a href="https://linkedin.com/in/isai-morales-lopez-37ab03255" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=plastic&logo=linkedin&logoColor=white">
-  </a>
-  <a href="mailto:isai.lemuel.m117@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-D14836?style=plastic&logo=gmail&logoColor=white">
-  </a>
-</p>
+**AI Architect · Senior AI Technical Lead · Software Engineer**
+
+Building intelligent systems, exploring complex software, and turning experiments into working technology.
+
+[LinkedIn](https://www.linkedin.com/in/isai-morales-lopez-37ab03255) · [GitHub](https://github.com/IsaiLemuel) · [Email](mailto:isai.lemuel.m117@gmail.com)
+
+Santiago, Chile
+
+</div>
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=%23FF0000&size=24&center=true&vCenter=true&width=800&height=50&lines=AI+Architect+at+Claro+VTR;Building+AURA+(Autonomous+AI+Assistant);Multi-Agent+Systems+%7C+LLMs+%7C+Automation;Telecom+Operations+Optimization;Always+learning+and+building+🚀">
-</p>
+## Engineering beyond the model
+
+I'm a computer engineer working at the intersection of software architecture, artificial intelligence, and applied research. My work spans financial services, telecommunications, enterprise automation, and independent technical experimentation.
+
+I am currently a **Senior AI Technical Lead at Itaú**, focused on applied AI, rapid prototyping, and technical leadership.
+
+I enjoy understanding how complex systems work, challenging their assumptions, and building practical alternatives — from autonomous agents and enterprise workflows to real-time simulation and software analysis.
+
+## Areas of work
+
+| Engineering | Research & experimentation |
+| :--- | :--- |
+| AI architecture and enterprise integration | Autonomous and multi-agent systems |
+| Software architecture, APIs and microservices | LLM evaluation, context and inference efficiency |
+| Workflow automation and operational monitoring | Reverse engineering and software analysis |
+| Cloud infrastructure and observability | Graphics, physics and biomechanical simulation |
+| Human oversight and reliable system execution | Rapid prototyping and developer tooling |
+
+## Keyships Analytics
+
+An independent engineering and research initiative in development, exploring how intelligent systems can help people understand, automate and improve complex processes.
+
+The lab brings together experiments across software engineering, artificial intelligence, systems analysis and simulation.
+
+### Research notebook
+
+| Research line | What I'm exploring |
+| :--- | :--- |
+| **Dunia IA** | Agent workspaces for autonomous research, planning, tool use and technical execution. |
+| **MIA & DOT** | Personal assistants and persistent agent supervision, including human-in-the-loop interaction. |
+| **Workflow systems** | Configurable automation, enterprise integrations, process monitoring and recovery. |
+| **LLM engineering** | Model benchmarking, tool-calling reliability, context management and inference economics. |
+| **Systems analysis** | Software behavior, program architecture, static analysis and reverse engineering techniques. |
+| **Simulation & graphics** | Real-time rendering, experimental game-engine tooling, physics and human locomotion. |
+
+These are independent research directions and experimental projects, not commercial product claims.
+
+## Professional journey
+
+| Period | Organization | Role / focus |
+| :--- | :--- | :--- |
+| 2026 — Present | **Itaú** | Senior AI Technical Lead |
+| 2025 — 2026 | **Claro VTR** | AI & application architecture, AURA, operational automation and telecom integrations |
+| 2024 — 2025 | **Houdini Grupo Firma** | Full-stack development, Angular, Node.js and data integration |
+| Earlier | **Isapre Consalud** | Internship — Pentaho ETL migration |
+| Earlier | **Universidad Autónoma de Chile** | Research assistant — computer vision applied to agricultural image analysis |
+
+## Education
+
+- **Civil Computer Engineering** — Universidad Católica del Maule (2018–2024)
+- **Oracle / Alura certification** — Full-stack development, SQL and web technologies
+
+## Technical toolbox
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | Python · JavaScript / TypeScript · Java · Rust and C++ (experimentation) |
+| **Intelligent systems** | LangChain · LangGraph · Deep Agents · MCP · RAG · LLM APIs |
+| **Application architecture** | FastAPI · Node.js · Spring Boot · REST APIs · Microservices · Event-driven systems |
+| **Cloud & infrastructure** | AWS · Amazon Bedrock · Docker · Kubernetes · GitLab CI/CD · ArgoCD · Linux |
+| **Data** | PostgreSQL · Oracle · SQLite · Pentaho · Power BI |
+| **Research tooling** | Ghidra · Local model inference · Static analysis · Simulation prototypes |
+
+## How I work
+
+```text
+question → hypothesis → prototype → measurement → iteration
+```
+
+- Understand the system before adding complexity.
+- Use deterministic code for reliability, validation and security.
+- Use AI where reasoning, adaptation and decision-making add value.
+- Measure results before committing to an architecture.
+- Keep learning by building things.
 
 ---
 
-### 🧠 About Me
+<div align="center">
 
-I am a **AI Architect at Claro VTR**, leading the design and evolution of **AURA (Autonomous AI Assistant)** — a multi-agent system focused on **technical support automation, pre-diagnosis, and intelligent decision-making in telecom operations**.
+**Interested in applied research, engineering collaboration and the next generation of software systems.**
 
-I specialize in building **scalable AI architectures**, integrating **LLMs, APIs, and enterprise systems**, and transforming complex operational flows into **autonomous intelligent systems**.
+[Get in touch](mailto:isai.lemuel.m117@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/isai-morales-lopez-37ab03255)
 
----
-
-### 🚀 Current Role
-
-- **Claro VTR** — *AI Architect*  
-  *2025 - Present*
-
-  - 🧠 Design of **multi-agent AI architecture (AURA)**
-  - 🔄 Automation of **technical diagnosis and ticket resolution**
-  - ⚙️ Integration with **TOA, OSM, TMF APIs, and telecom systems**
-  - 📡 Optimization of **field technician operations**
-  - 🧩 Development of **AI-driven workflows (LangGraph, LLMs)**
-  - 📊 Monitoring, observability, and AI decision tracking
-
----
-
-### 🏗️ Previous Experience
-
-- **Houdini Grupo Firma** — *Full-Stack Developer*  
-  *2024 - 2025*  
-  Development with **Angular, Node.js**, and **data integration (Pentaho, Power BI)**
-
-- **Isapre Consalud** — *Intern*  
-  Migration of **Pentaho ETLs (5.4 → 9.0)**
-
-- **Autonomous University of Chile** — *Research Assistant*  
-  AI applied to **image processing (cherry caliber detection)**
-
----
-
-### ⚙️ Tech Stack
-
-#### 🧠 AI & Data
-- LLMs (LangChain, LangGraph, LM Studio)
-- RAG Systems & Embeddings
-- Python (AI, automation, data pipelines)
-
-#### 💻 Backend & Architecture
-- FastAPI, Node.js, Java (Spring Boot)
-- Microservices & API Design
-- Event-driven systems
-
-#### 🌐 Frontend
-- Angular
-- HTML / CSS / JS dashboards
-
-#### 🗄️ Data & Integration
-- Oracle, PostgreSQL
-- Pentaho Data Integration
-- Power BI
-
-#### ☁️ DevOps & Infra
-- Docker, Kubernetes
-- GitLab CI/CD
-- ArgoCD
-- Linux
-
----
-
-### 🧩 What I Build
-
-- 🤖 Autonomous AI Assistants (MIA / AURA)
-- 🧠 Multi-agent orchestration systems
-- 🔄 Intelligent workflows for telecom operations
-- 📊 AI-driven dashboards and monitoring systems
-- ⚡ Automation tools for real-world technical processes
-
----
-
-### 🌱 Academic Background
-
-- **Civil Computer Engineering** — Catholic University of Maule  
-  *2018 - 2024*
-
-- **Oracle Certification (Alura)**  
-  Full-stack, SQL, Web
-
----
-
-### 📊 GitHub Stats
-
-<details>
-  <summary><b>🔥 Streak Stats</b></summary>
-  <p align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=isai-morales-lopez&theme=tokyonight_duo"/>
-  </p>
-</details>
-
-<details>
-  <summary><b>💻 Profile Stats</b></summary>
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=isai-morales-lopez&show_icons=true&theme=tokyonight" height="180px"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=isai-morales-lopez&theme=tokyonight" height="180px"/>
-  </p>
-</details>
-
-<details>
-  <summary><b>🏆 Trophies</b></summary>
-  <p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=isai-morales-lopez&theme=tokyonight&no-bg=true&column=4"/>
-  </p>
-</details>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=isai-morales-lopez&label=Profile%20views&color=FF0000&style=plastic"/>
-</p>
+</div>
